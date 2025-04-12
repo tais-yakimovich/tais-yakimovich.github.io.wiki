@@ -1,4 +1,4 @@
-**## Purpose**
+**##Purpose**
 
 To provide a clear picture of how the app is structured and how different components interact.
 
@@ -7,7 +7,7 @@ To provide a clear picture of how the app is structured and how different compon
 
 ***
 
-**## Frontend Architecture**
+**##Frontend Architecture**
 
 * Built using FlutterFlow with Dart/Flutter as the underlying language.
 * Pages: HomePage, Discover, Cart, MySubscription, Settings, Orders, Product Page, Tracking, PaymentInfo, Update Shipping 
@@ -16,7 +16,7 @@ To provide a clear picture of how the app is structured and how different compon
 
 ***
 
-**## Backend Architecture**
+**##Backend Architecture**
 
 * Firebase Firestore for real-time data storage
 * Shopify Authentication with OAuth
