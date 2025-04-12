@@ -1,5 +1,5 @@
 
-![nadatrace-app-logo](https://github.com/user-attachments/assets/bfcd0700-36cb-4cab-b53b-5c86b48619dd)
+![nadatrace-logo](https://github.com/user-attachments/assets/4e771be7-df97-4ca8-b8a6-10ad6f2a01cb)
 
 Welcome to the Nadatrace Wiki! This document provides technical guidance for developers working on the Nadatrace app, including integration details, data structure, and feature architecture.
 
