@@ -18,7 +18,7 @@ Nadatrace is a FlutterFlow-based mobile app that helps users shop sustainably an
 
 ***
 
-## Main features:
+## Main features
 
 * Shopify login and authentication
 * Real-time order tracking via Shopify API
@@ -26,7 +26,7 @@ Nadatrace is a FlutterFlow-based mobile app that helps users shop sustainably an
 * Carbon footprint tracking based on lifestyle habits and purchase data
 * Personalized content feed and tips on sustainable living
 
-## Technologies Used:
+## Technologies Used
 
 * Dart / Flutter (FlutterFlow)
 * Firebase (Firestore, Cloud Functions, Analytics)
