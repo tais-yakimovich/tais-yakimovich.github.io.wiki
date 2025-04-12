@@ -12,7 +12,7 @@ Nadatrace is a FlutterFlow-based mobile app that helps users shop sustainably an
 
 **Project name:** Nadatrace
 
-** Purpose:** Empower users to shop sustainably by tracking their purchases and understanding the carbon footprint of their consumption habits.
+**Purpose:** Empower users to shop sustainably by tracking their purchases and understanding the carbon footprint of their consumption habits.
 
 **Brief description:** Nadatrace is a mobile app that connects to Shopify and Firebase to track purchases, manage subscriptions, and calculate individual carbon impact using lifestyle data and product metadata.
 
