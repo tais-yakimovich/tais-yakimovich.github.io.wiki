@@ -27,15 +27,15 @@ Describe how users interact with the app from login to using core features.
 * Log In → discoverLayout2
 
 **Discover & Tracking Flow**
-  _discoverLayout2_
+*  _discoverLayout2_
 * Sustainability content blocks and engagement CTAs.
 
-  Buttons:
+* Buttons:
 * Start Tracking → tracking
 * Learn More (Products) → productPage
 * Bottom nav → routes to tracking and profile
 
-  _tracking_
+*  _tracking_
 * Carbon footprint analytics
 * Comparison data and visualizations
   Bottom navigation bar for:
@@ -50,13 +50,13 @@ Describe how users interact with the app from login to using core features.
 
 **Profile Management Flow**
 
-  _ProfilePage_
+* _ProfilePage_
 * Input fields for users': Name, Address, Birthday
 * Button: Complete Profile → discoverLayout2
 
 **ProfileSettings**
 * Display user info
-  _Menu options:_
+*  _Menu options:_
 * Subscription → MySubscription
 * Orders → order
 * About Us, Privacy Policy, Help
@@ -65,7 +65,7 @@ Describe how users interact with the app from login to using core features.
 **Subscription Flow**
 * MySubscription
 * Current plan display
-  _Sections:_
+*  _Sections:_
 * Change Plan
 * Shipping Information → updateShipping
 * Payment Method → update payment
