@@ -28,7 +28,7 @@ Describe how users interact with the app from login to using core features.
 
 **Discover & Tracking Flow**
   _discoverLayout2_
-Sustainability content blocks and engagement CTAs.
+* Sustainability content blocks and engagement CTAs.
 
   Buttons:
 * Start Tracking → tracking
@@ -49,10 +49,10 @@ Sustainability content blocks and engagement CTAs.
 * Return to Discover → discoverLayout2
 
 **Profile Management Flow**
+
   _ProfilePage_
 * Input fields for users': Name, Address, Birthday
-
-  Button: Complete Profile → discoverLayout2
+* Button: Complete Profile → discoverLayout2
 
 **ProfileSettings**
 * Display user info
